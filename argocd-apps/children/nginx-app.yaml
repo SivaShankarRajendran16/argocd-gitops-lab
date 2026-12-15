@@ -19,6 +19,10 @@ spec:
     namespace: nginx-demo
 
   syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+
     syncOptions:
       - CreateNamespace=true
 
